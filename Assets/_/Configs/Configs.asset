@@ -1,0 +1,382 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a9bf75d077134b71ad0fe0dc58c9937f, type: 3}
+  m_Name: Configs
+  m_EditorClassIdentifier: Assembly-CSharp::Configs
+  Tapes:
+  - Bpm: 70
+    DifficultyLevel: 10
+    Color: {r: 1, g: 0.72012365, b: 0, a: 1}
+    Samples:
+    - Type: 10
+      Clip: {fileID: 8300000, guid: 598d9ea142e1ef64cbace0ee506db16c, type: 3}
+  - Bpm: 70
+    DifficultyLevel: 9
+    Color: {r: 0.00632963, g: 0.4792453, b: 0.034148227, a: 1}
+    Samples:
+    - Type: 4
+      Clip: {fileID: 8300000, guid: cca2e33d0a7817b44ba3ec0bb8ca12bc, type: 3}
+  - Bpm: 100
+    DifficultyLevel: 8
+    Color: {r: 0.9622642, g: 0.20426577, b: 0.17248121, a: 1}
+    Samples:
+    - Type: 1
+      Clip: {fileID: 8300000, guid: 32fd9326a3652bf4a91aabb08920c1ab, type: 3}
+    - Type: 2
+      Clip: {fileID: 8300000, guid: 11e6871589391424b9154c55d46a6b22, type: 3}
+  - Bpm: 100
+    DifficultyLevel: 8
+    Color: {r: 0.17254902, g: 0.27665094, b: 0.9607843, a: 1}
+    Samples:
+    - Type: 6
+      Clip: {fileID: 8300000, guid: c78c54c4e10252f4190d0176c8ff4330, type: 3}
+    - Type: 9
+      Clip: {fileID: 8300000, guid: 228272d39a838e641ad0d3338868e76b, type: 3}
+  - Bpm: 120
+    DifficultyLevel: 7
+    Color: {r: 0.63534, g: 0.30320394, b: 0.9622642, a: 1}
+    Samples:
+    - Type: 1
+      Clip: {fileID: 8300000, guid: f2bc0a421fd2fc042a53d7e062711b2a, type: 3}
+    - Type: 2
+      Clip: {fileID: 8300000, guid: 79e18d922003f6d4b8fa56edcb3447a0, type: 3}
+    - Type: 11
+      Clip: {fileID: 8300000, guid: 36a9308eca6a24e4ca4d287c2c5576a8, type: 3}
+  - Bpm: 110
+    DifficultyLevel: 6
+    Color: {r: 0.9607843, g: 0.30196083, b: 0.74083114, a: 1}
+    Samples:
+    - Type: 5
+      Clip: {fileID: 8300000, guid: 9330809f3ccdc5740846986131998c83, type: 3}
+    - Type: 10
+      Clip: {fileID: 8300000, guid: fa831ed229ce4264484fb580c7f9eae9, type: 3}
+  - Bpm: 110
+    DifficultyLevel: 6
+    Color: {r: 0.30196083, g: 0.9607843, b: 0.932929, a: 1}
+    Samples:
+    - Type: 13
+      Clip: {fileID: 8300000, guid: 879293eba57c9024aaa4bb7c9c9b7459, type: 3}
+    - Type: 2
+      Clip: {fileID: 8300000, guid: 11e6871589391424b9154c55d46a6b22, type: 3}
+  - Bpm: 110
+    DifficultyLevel: 6
+    Color: {r: 0.9547169, g: 0.93146414, b: 0.23597719, a: 1}
+    Samples:
+    - Type: 6
+      Clip: {fileID: 8300000, guid: c78c54c4e10252f4190d0176c8ff4330, type: 3}
+    - Type: 9
+      Clip: {fileID: 8300000, guid: bb72d4ae02957ca46990c87bbe28a9c4, type: 3}
+  - Bpm: 70
+    DifficultyLevel: 5
+    Color: {r: 0.39811546, g: 0.96981126, b: 0.26898536, a: 1}
+    Samples:
+    - Type: 1
+      Clip: {fileID: 8300000, guid: f2bc0a421fd2fc042a53d7e062711b2a, type: 3}
+    - Type: 2
+      Clip: {fileID: 8300000, guid: c2ac2eb23c05b0e408147ec6f798e018, type: 3}
+    - Type: 4
+      Clip: {fileID: 8300000, guid: cca2e33d0a7817b44ba3ec0bb8ca12bc, type: 3}
+    - Type: 10
+      Clip: {fileID: 8300000, guid: e528215b7801923498bc664e51ac72b9, type: 3}
+  - Bpm: 90
+    DifficultyLevel: 4
+    Color: {r: 0.6464355, g: 0.31025267, b: 0.93962264, a: 1}
+    Samples:
+    - Type: 1
+      Clip: {fileID: 8300000, guid: 1abce4eee689fd540b283d65c91ad9d3, type: 3}
+    - Type: 13
+      Clip: {fileID: 8300000, guid: 879293eba57c9024aaa4bb7c9c9b7459, type: 3}
+  - Bpm: 90
+    DifficultyLevel: 4
+    Color: {r: 0.4768905, g: 0.32499105, b: 0.9622642, a: 1}
+    Samples:
+    - Type: 1
+      Clip: {fileID: 8300000, guid: ae8a50a5ac996d6498c1d8cac911696b, type: 3}
+    - Type: 13
+      Clip: {fileID: 8300000, guid: 81fedc62f0ebf6142bafec37fccacdcc, type: 3}
+  - Bpm: 50
+    DifficultyLevel: 3
+    Color: {r: 0.7735849, g: 0.02773218, b: 0.043983266, a: 1}
+    Samples:
+    - Type: 1
+      Clip: {fileID: 8300000, guid: f0ef8d9f88e9e8144b87eaa5c72e5e33, type: 3}
+    - Type: 2
+      Clip: {fileID: 8300000, guid: 24399075fabdd5a4abe6b55ce2116896, type: 3}
+    - Type: 8
+      Clip: {fileID: 8300000, guid: 5eebce21adc7d4f409c9213081e35297, type: 3}
+    - Type: 11
+      Clip: {fileID: 8300000, guid: 36a9308eca6a24e4ca4d287c2c5576a8, type: 3}
+  - Bpm: 40
+    DifficultyLevel: 2
+    Color: {r: 0.94236887, g: 0.94716984, b: 0.46286222, a: 1}
+    Samples:
+    - Type: 6
+      Clip: {fileID: 8300000, guid: c25397ba7962de1439a1e5a84c5a98cb, type: 3}
+    - Type: 10
+      Clip: {fileID: 8300000, guid: 7c094b4312e696f43bf9d6e4eff6f0ba, type: 3}
+  - Bpm: 40
+    DifficultyLevel: 2
+    Color: {r: 0.93962264, g: 0.6503164, b: 0.3457101, a: 1}
+    Samples:
+    - Type: 6
+      Clip: {fileID: 8300000, guid: b7d2c4b765d1c0d49ad258202d08804a, type: 3}
+    - Type: 10
+      Clip: {fileID: 8300000, guid: bf7f6a469207aa04cb7fee63fc69d238, type: 3}
+  - Bpm: 50
+    DifficultyLevel: 1
+    Color: {r: 0.24528301, g: 0.22908507, b: 0.22908507, a: 1}
+    Samples:
+    - Type: 1
+      Clip: {fileID: 8300000, guid: f0ef8d9f88e9e8144b87eaa5c72e5e33, type: 3}
+    - Type: 2
+      Clip: {fileID: 8300000, guid: 835ed641287e4b146a654cafc05d228d, type: 3}
+    - Type: 10
+      Clip: {fileID: 8300000, guid: 598d9ea142e1ef64cbace0ee506db16c, type: 3}
+    - Type: 13
+      Clip: {fileID: 8300000, guid: 879293eba57c9024aaa4bb7c9c9b7459, type: 3}
+  Patterns:
+  - SampleType: 10
+    DifficultyLevel: 10
+    Rhythm: 1000100010001000
+  - SampleType: 4
+    DifficultyLevel: 9
+    Rhythm: 1000110010000000
+  - SampleType: 4
+    DifficultyLevel: 9
+    Rhythm: 1010000010001000
+  - SampleType: 1
+    DifficultyLevel: 8
+    Rhythm: 1000000000100000
+  - SampleType: 2
+    DifficultyLevel: 8
+    Rhythm: 0000100000001000
+  - SampleType: 6
+    DifficultyLevel: 8
+    Rhythm: 1000000010000000
+  - SampleType: 9
+    DifficultyLevel: 8
+    Rhythm: 0000100000100000
+  - SampleType: 1
+    DifficultyLevel: 7
+    Rhythm: 1010100010101000
+  - SampleType: 1
+    DifficultyLevel: 7
+    Rhythm: 1010101000001010
+  - SampleType: 2
+    DifficultyLevel: 7
+    Rhythm: 0000100000001000
+  - SampleType: 2
+    DifficultyLevel: 7
+    Rhythm: 0000100000001011
+  - SampleType: 11
+    DifficultyLevel: 7
+    Rhythm: 0010001000100010
+  - SampleType: 11
+    DifficultyLevel: 7
+    Rhythm: 1000100010001000
+  - SampleType: 5
+    DifficultyLevel: 6
+    Rhythm: 0010010001001000
+  - SampleType: 5
+    DifficultyLevel: 6
+    Rhythm: 1000100100101000
+  - SampleType: 10
+    DifficultyLevel: 6
+    Rhythm: 0001000100010100
+  - SampleType: 10
+    DifficultyLevel: 6
+    Rhythm: 1010001001001000
+  - SampleType: 13
+    DifficultyLevel: 6
+    Rhythm: 0100100001001000
+  - SampleType: 13
+    DifficultyLevel: 6
+    Rhythm: 1001001010000100
+  - SampleType: 2
+    DifficultyLevel: 6
+    Rhythm: 1000100110011000
+  - SampleType: 2
+    DifficultyLevel: 6
+    Rhythm: 0001000001000001
+  - SampleType: 6
+    DifficultyLevel: 6
+    Rhythm: 0001001000100100
+  - SampleType: 6
+    DifficultyLevel: 6
+    Rhythm: 0110010001100100
+  - SampleType: 9
+    DifficultyLevel: 6
+    Rhythm: 1000100100101000
+  - SampleType: 9
+    DifficultyLevel: 6
+    Rhythm: 0100100100100000
+  - SampleType: 1
+    DifficultyLevel: 5
+    Rhythm: 0001000100010000
+  - SampleType: 1
+    DifficultyLevel: 5
+    Rhythm: 0001000100100000
+  - SampleType: 2
+    DifficultyLevel: 5
+    Rhythm: 1000100011001000
+  - SampleType: 2
+    DifficultyLevel: 5
+    Rhythm: 1000100001100000
+  - SampleType: 4
+    DifficultyLevel: 5
+    Rhythm: 0011000000110000
+  - SampleType: 4
+    DifficultyLevel: 5
+    Rhythm: 0001100000011000
+  - SampleType: 10
+    DifficultyLevel: 5
+    Rhythm: 0100010001000100
+  - SampleType: 10
+    DifficultyLevel: 5
+    Rhythm: 0100010001000001
+  - SampleType: 1
+    DifficultyLevel: 4
+    Rhythm: 1010100010010010
+  - SampleType: 1
+    DifficultyLevel: 4
+    Rhythm: 1010101000101010
+  - SampleType: 1
+    DifficultyLevel: 4
+    Rhythm: 1010100001010101
+  - SampleType: 1
+    DifficultyLevel: 4
+    Rhythm: 1010100100101010
+  - SampleType: 13
+    DifficultyLevel: 4
+    Rhythm: 0010001000100010
+  - SampleType: 13
+    DifficultyLevel: 4
+    Rhythm: 0001000100010001
+  - SampleType: 13
+    DifficultyLevel: 4
+    Rhythm: 0000100010001000
+  - SampleType: 13
+    DifficultyLevel: 4
+    Rhythm: 0001000100010000
+  - SampleType: 1
+    DifficultyLevel: 3
+    Rhythm: 1000110010001100
+  - SampleType: 1
+    DifficultyLevel: 3
+    Rhythm: 1000110110001000
+  - SampleType: 1
+    DifficultyLevel: 3
+    Rhythm: 1000100110001100
+  - SampleType: 2
+    DifficultyLevel: 3
+    Rhythm: 0010001000100011
+  - SampleType: 2
+    DifficultyLevel: 3
+    Rhythm: 0010001001000011
+  - SampleType: 2
+    DifficultyLevel: 3
+    Rhythm: 0010001010100011
+  - SampleType: 8
+    DifficultyLevel: 3
+    Rhythm: 1000000010000000
+  - SampleType: 8
+    DifficultyLevel: 3
+    Rhythm: 1000000001000000
+  - SampleType: 8
+    DifficultyLevel: 3
+    Rhythm: 1000100000000000
+  - SampleType: 11
+    DifficultyLevel: 3
+    Rhythm: 0001000000010000
+  - SampleType: 11
+    DifficultyLevel: 3
+    Rhythm: 0010000000100000
+  - SampleType: 11
+    DifficultyLevel: 3
+    Rhythm: 0100000001000000
+  - SampleType: 6
+    DifficultyLevel: 2
+    Rhythm: 0110011001100110
+  - SampleType: 6
+    DifficultyLevel: 2
+    Rhythm: 0110011000110011
+  - SampleType: 6
+    DifficultyLevel: 2
+    Rhythm: 1100110001100110
+  - SampleType: 6
+    DifficultyLevel: 2
+    Rhythm: 0011001100110011
+  - SampleType: 10
+    DifficultyLevel: 2
+    Rhythm: 0011011000110110
+  - SampleType: 10
+    DifficultyLevel: 2
+    Rhythm: 0000110000110000
+  - SampleType: 10
+    DifficultyLevel: 2
+    Rhythm: 0000110000001100
+  - SampleType: 10
+    DifficultyLevel: 2
+    Rhythm: 0001100110001100
+  - SampleType: 1
+    DifficultyLevel: 1
+    Rhythm: 1111001111001111
+  - SampleType: 1
+    DifficultyLevel: 1
+    Rhythm: 1110011110011110
+  - SampleType: 2
+    DifficultyLevel: 1
+    Rhythm: 0011000110001100
+  - SampleType: 2
+    DifficultyLevel: 1
+    Rhythm: 0001100011000110
+  - SampleType: 10
+    DifficultyLevel: 1
+    Rhythm: 0010010010010010
+  - SampleType: 10
+    DifficultyLevel: 1
+    Rhythm: 0100100100100100
+  - SampleType: 13
+    DifficultyLevel: 1
+    Rhythm: 0000110000001100
+  - SampleType: 13
+    DifficultyLevel: 1
+    Rhythm: 0001100000011000
+  sampleColors:
+  - type: 1
+    color: {r: 0.37250924, g: 0.2806052, b: 0.98490566, a: 1}
+  - type: 2
+    color: {r: 1, g: 0.34528297, b: 0.48793882, a: 1}
+  - type: 3
+    color: {r: 0.2806052, g: 0.9277733, b: 0.98490566, a: 1}
+  - type: 4
+    color: {r: 0.36954784, g: 0.89433956, b: 0.53496414, a: 1}
+  - type: 5
+    color: {r: 0.7812187, g: 0.97735846, b: 0.24157348, a: 1}
+  - type: 6
+    color: {r: 0.97735846, g: 0.6656766, b: 0.27107865, a: 1}
+  - type: 7
+    color: {r: 0.43784258, g: 0.9245283, b: 0.7710484, a: 1}
+  - type: 8
+    color: {r: 0.97735846, g: 0.35221788, b: 0.35221788, a: 1}
+  - type: 9
+    color: {r: 0.25471687, g: 0.74632645, b: 1, a: 1}
+  - type: 10
+    color: {r: 0.9547169, g: 0.8421237, b: 0.37287995, a: 1}
+  - type: 11
+    color: {r: 0.9376962, g: 0.41008896, b: 0.9924528, a: 1}
+  - type: 12
+    color: {r: 0.35563537, g: 0.94716984, b: 0.41775072, a: 1}
+  - type: 13
+    color: {r: 0.7677587, g: 0.48867923, b: 1, a: 1}
+  - type: 0
+    color: {r: 1, g: 1, b: 1, a: 1}
